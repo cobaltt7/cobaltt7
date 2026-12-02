@@ -6,75 +6,6 @@ Significant contributions that I have made to various open-source projects over 
 
 ### Maintainer since January 2025
 
-- [#5707](https://github.com/psf/black/pull/5707) (2026-11-18): Stop including pip & build dependencies in Docker build
-- [#5706](https://github.com/psf/black/pull/5706) (2026-11-18): Cleanup integrations docs
-- [#5657](https://github.com/psf/black/pull/5657) (2026-11-03): Ensure `parenthesize_expressions_with_comments` is in preview
-- [#5632](https://github.com/psf/black/pull/5632) (2026-10-27): Resolve Pytest deprecation
-- [#5627](https://github.com/psf/black/pull/5627) (2026-10-27): wrap_long_dict_values_in_parens: Respect user choice if no delimiters
-- [#5616](https://github.com/psf/black/pull/5616) (2026-10-25): Drop 3.10 & update dependencies
-- [#5614](https://github.com/psf/black/pull/5614) (2026-10-25): Remove unused code
-- [#5483](https://github.com/psf/black/pull/5483) (2026-10-05): Update contributing guidlines
-- [#5384](https://github.com/psf/black/pull/5384) (2026-09-02): Bump mypy from 2.3.0 to 2.3.1
-- [#5319](https://github.com/psf/black/pull/5319) (2026-08-19): Delete scripts/migrate-black.py
-- [#5296](https://github.com/psf/black/pull/5296) (2026-08-06): Refactor release process to be more automated and use immutable releases
-- [#5294](https://github.com/psf/black/pull/5294) (2026-08-04): docs: fix typos in docstrings, and remove some unused code
-- [#5293](https://github.com/psf/black/pull/5293) (2026-08-04): fix PIP_UPLOADED_PRIOR_TO in Dockerfile
-- [#5258](https://github.com/psf/black/pull/5258) (2026-07-24): Ignore permission errors when reading cache
-- [#5255](https://github.com/psf/black/pull/5255) (2026-07-22): Bump myst-parser to 5.1.0
-- [#5254](https://github.com/psf/black/pull/5254) (2026-07-22): Bump cibuildwheel to 4.1.0
-- [#5248](https://github.com/psf/black/pull/5248) (2026-07-21): Bump prettier to 3.9.6
-- [#5247](https://github.com/psf/black/pull/5247) (2026-07-21): Bump mypy to 2.3.0
-- [#5159](https://github.com/psf/black/pull/5159) (2026-05-30): Bump Python version in CI
-- [#5140](https://github.com/psf/black/pull/5140) (2026-05-18): Prepare release 26.5.1
-- [#5136](https://github.com/psf/black/pull/5136) (2026-05-18): CI Hotfixes
-- [#5134](https://github.com/psf/black/pull/5134) (2026-05-16): Fix publish binaries again on Windows
-- [#5133](https://github.com/psf/black/pull/5133) (2026-05-16): Fix publish binaries workflow
-- [#5131](https://github.com/psf/black/pull/5131) (2026-05-16): Prepare release 26.5.0
-- [#5115](https://github.com/psf/black/pull/5115) (2026-04-24): docs: update deprecated PEP URLs to peps.python.org
-- [#5101](https://github.com/psf/black/pull/5101) (2026-04-15): Run most CI on 3.15
-- [#5098](https://github.com/psf/black/pull/5098) (2026-04-13): Revert "[pre-commit.ci] pre-commit autoupdate"
-- [#5094](https://github.com/psf/black/pull/5094) (2026-04-12): Update old comments & add back Hatch plugins
-- [#5069](https://github.com/psf/black/pull/5069) (2026-03-30): Add tests for #3350
-- [#5036](https://github.com/psf/black/pull/5036) (2026-03-08): Add new changelog
-- [#5035](https://github.com/psf/black/pull/5035) (2026-03-08): Minor release patches
-- [#5028](https://github.com/psf/black/pull/5028) (2026-03-06): Revert "Bump hatch from 1.15.1 to 1.16.4"
-- [#5012](https://github.com/psf/black/pull/5012) (2026-03-02): Fix Dependabot config
-- [#5011](https://github.com/psf/black/pull/5011) (2026-03-01): Add an upper bound to `virtualenv` in the build deps
-- [#5000](https://github.com/psf/black/pull/5000) (2026-02-21): Fix `wrap_comprehension_in` docs
-- [#4978](https://github.com/psf/black/pull/4978) (2026-02-01): A few more small CI tweaks
-- [pytokens#19](https://github.com/tusharsadhwani/pytokens/pull/19) (2026-01-23): Don't emit dedents after an escaped new line
-- [#4964](https://github.com/psf/black/pull/4964) (2026-01-19): Don't double-decode input, causing non-UTF-8 files to be corrupted
-- [#4962](https://github.com/psf/black/pull/4962) (2026-01-18): Add new changelog
-- [#4958](https://github.com/psf/black/pull/4958) (2026-01-15): Handle pathspec v1 changes
-- [#4928](https://github.com/psf/black/pull/4928) (2025-12-29): Various CI and doc refactors
-- [#4895](https://github.com/psf/black/pull/4895) (2025-12-08): Pin actions/checkout@v5.0.0
-- [#4894](https://github.com/psf/black/pull/4894) (2025-12-08): Fix new lines being added after imports with `# fmt: skip` on them
-- [#4893](https://github.com/psf/black/pull/4893) (2025-12-08): Revert "Fix `# fmt: skip` ignored in deeply nested expressions"
-- [#4892](https://github.com/psf/black/pull/4892) (2025-12-07): Prepare 2026.1.0 release
-- [#4891](https://github.com/psf/black/pull/4891) (2025-12-07): Prepare 25.12.0 release
-- [#4881](https://github.com/psf/black/pull/4881) (2025-12-04): wrap_comprehension_in: Retain user's choice if there's delimiters
-- [#4878](https://github.com/psf/black/pull/4878) (2025-12-01): Pin Hatch to hopefully fix Docker builds
-- [#4876](https://github.com/psf/black/pull/4876) (2025-11-29): Attempt to fix Docker build failures
-- [#4874](https://github.com/psf/black/pull/4874) (2025-11-28): Remove old `noqa` comments and disable `C901` globally
-- [#4868](https://github.com/psf/black/pull/4868) (2025-11-26): Fix syntax in diff-shades conditional for compare job
-- [#4867](https://github.com/psf/black/pull/4867) (2025-11-25): Minor CI improvements
-- [diff-shades#20](https://github.com/ichard26/diff-shades/pull/20) (2025-11-25): Update Python version requirements and arguments
-- [#4856](https://github.com/psf/black/pull/4856) (2025-11-22): Fix crashes when fmt directives are indented
-- [#4855](https://github.com/psf/black/pull/4855) (2025-11-21): Fix `fmt: skip` skipping the line after instead of the line it's on
-- [#4854](https://github.com/psf/black/pull/4854) (2025-11-21): Fix `fix_fmt_skip_in_one_liners` crashing on annotated parameters
-- [#4853](https://github.com/psf/black/pull/4853) (2025-11-21): Fix `fix_fmt_skip_in_one_liners` crashing on `with` statements
-- [#4836](https://github.com/psf/black/pull/4836) (2025-11-10): Add new changelog
-- [#4830](https://github.com/psf/black/pull/4830) (2025-11-09): fix windows wheels
-- [#4801](https://github.com/psf/black/pull/4801) (2025-10-19): doc: Add note to changelog to use PR numbers
-- [#4799](https://github.com/psf/black/pull/4799) (2025-10-18): Revert "ci: Run diff-shades on unstable instead of preview (#4741)"
-- [#4798](https://github.com/psf/black/pull/4798) (2025-10-18): chore: gitignore .pyd files
-- [#4767](https://github.com/psf/black/pull/4767) (2025-09-26): ci: try running diff-shades runs concurrently
-- [#4766](https://github.com/psf/black/pull/4766) (2025-09-25): ci: ignore `#\r` in Fuzz
-- [#4760](https://github.com/psf/black/pull/4760) (2025-09-20): Move `multiline_string_handling` from unstable to preview
-- [#4745](https://github.com/psf/black/pull/4745) (2025-09-11): Fix mypy type issue
-- [#4741](https://github.com/psf/black/pull/4741) (2025-08-31): ci: Run diff-shades on unstable instead of preview
-- [diff-shades#19](https://github.com/ichard26/diff-shades/pull/19) (2025-08-24): Add `--force-unstable-style` flag
-- [#4716](https://github.com/psf/black/pull/4716) (2025-07-27): Update PR Template
 - [#4699](https://github.com/psf/black/pull/4699) (2025-06-20): Wrap the `in` clause of comprehensions across lines if necessary
 - [#4665](https://github.com/psf/black/pull/4665) (2025-05-12): CI: Remove now-uneeded workarounds
 - [#4662](https://github.com/psf/black/pull/4662) (2025-05-04): Update Prettier pre-commit configuration
@@ -175,7 +106,6 @@ Significant contributions that I have made to various open-source projects over 
 
 - [#2965](https://github.com/highlightjs/highlight.js/pull/2965) (2021-01-19): Add missing comma to SUPPORTED_LANGUAGES.md
 - [#2867](https://github.com/highlightjs/highlight.js/pull/2867) (2020-11-15): Add BBcode to language table
-- [highlightjs-bbcode#1](https://github.com/highlightjs/highlightjs-bbcode/pull/1) (2020-11-15): Change robots-txt to bbcode
 
 ## Misc
 
