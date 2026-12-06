@@ -6,6 +6,7 @@ Significant contributions that I have made to various open-source projects over 
 
 ### Maintainer since January 2025
 
+- [#5805](https://github.com/psf/black/pull/5805) (2026-12-06): Don't normalize parens around splittable long string return types in stable
 - [#5707](https://github.com/psf/black/pull/5707) (2026-11-18): Stop including pip & build dependencies in Docker build
 - [#5706](https://github.com/psf/black/pull/5706) (2026-11-18): Cleanup integrations docs
 - [#5657](https://github.com/psf/black/pull/5657) (2026-11-03): Ensure `parenthesize_expressions_with_comments` is in preview
