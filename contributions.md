@@ -6,6 +6,7 @@ Significant contributions that I have made to various open-source projects over 
 
 ### Maintainer since January 2025
 
+- [#5899](https://github.com/psf/black/pull/5899) (2026-12-19): Disable B916
 - [#5818](https://github.com/psf/black/pull/5818) (2026-12-07): Remove preview features from the --enable-unstable-feature list without rejecting them
 - [#5817](https://github.com/psf/black/pull/5817) (2026-12-07): wrap_long_dict_values_in_parens: Don't wrap if it introduces another level of splitting
 - [#5805](https://github.com/psf/black/pull/5805) (2026-12-06): Don't normalize parens around splittable long string return types in stable
